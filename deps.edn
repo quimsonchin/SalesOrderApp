@@ -1,0 +1,6 @@
+;; deps.edn
+;; ---------
+;; it is used to manage dependencies for Clojure projects
+;; ---------
+;; This file specifies the paths and dependencies
+{:paths ["."], :deps {}}
